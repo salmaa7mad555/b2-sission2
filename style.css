@@ -1,0 +1,62 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+ul{
+    padding: 5px;
+    margin-left: 80%;
+}
+
+.cont{
+    background-image: linear-gradient(to left,rgb(56, 21, 82), rgb(47, 43, 109), rgb(7, 35, 214));
+}
+.card{
+box-shadow: 5px 5px 5px rgba(5, 9, 133, 0.422);
+    background-image: linear-gradient(to left,rgb(56, 21, 82), rgb(47, 43, 109), rgb(7, 35, 214));
+}
+.carousel-item{
+    background-image: linear-gradient(to left,rgba(15, 15, 240, 0.721) ,rgb(93, 6, 207), rgb(107, 3, 148));
+    padding: 200px;
+    font-size: xx-large;
+    font-weight: bold;
+}
+footer{
+    padding: 20px;
+}
+i{
+    padding: 15px;
+    font-size: xx-large;
+    font-weight: 900;
+
+}
+.bot{
+    font-size: xx-large;
+    text-align: start;
+    font-weight: bolder;
+}
+
+
+
+.hex{
+    width: 80px;
+    height: 90px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    font-weight:800 ;
+    color: #fff;
+
+}
+.hex-h{
+background-color:#e83e8c ;
+}
+.hex-u{
+background-color:#0d8fd0 ;
+}
+.hex-g{
+background-color:#1aa97b;
+}
+.hex-o{
+background-color:#f5c518;
+}
